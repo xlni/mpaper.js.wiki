@@ -3,7 +3,7 @@ What makes mpaper unique is its synchronized coding style for animation in Javas
 ### [Hello World](https://github.com/xlni/mpaper.js/wiki/Hello-World)
 ### [Code Structure](https://github.com/xlni/mpaper.js/wiki/Code-Structure)
 ### [Env Variables](https://github.com/xlni/mpaper.js/wiki/Env-Variables)
-### Control Animation Workflow
+### [Control Animation Workflow](https://github.com/xlni/mpaper.js/wiki/Control-Animation-Workflow)
 ### Object creation and removing
 ### Animation Effects
 ### Use Anime.js API
