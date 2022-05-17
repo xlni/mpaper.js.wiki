@@ -1,7 +1,7 @@
 MPaper.js integrate [Paper.js](https://travis-ci.org/paperjs/mpaper.js) with [Anime.js](https://animejs.com/) for animation API. it also borrow some API design ideas and codes from [Manim Community](https://docs.manim.community/en/stable/index.html).
 What makes mpaper unique is its synchronized coding style for animation in Javascript Env.
 ### [Hello World](https://github.com/xlni/mpaper.js/wiki/Hello-World)
-### Code Structure
+### [Code Structure](https://github.com/xlni/mpaper.js/wiki/Code-Structure)
 ### Env Variables
 ### Control Animation Workflow
 ### Object creation and removing
