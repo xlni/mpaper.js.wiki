@@ -15,4 +15,4 @@ What makes mpaper unique is its synchronized coding style for animation in Javas
 ### Text
 ### Updater
 ### Skin and Colors
-### More 
+### Vector Operations from Paper.js
