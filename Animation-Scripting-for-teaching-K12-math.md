@@ -2,7 +2,7 @@ MPaper.js integrate [Paper.js](https://travis-ci.org/paperjs/mpaper.js) with [An
 What makes mpaper unique is its synchronized coding style for animation in Javascript Env.
 ### [Hello World](https://github.com/xlni/mpaper.js/wiki/Hello-World)
 ### [Code Structure](https://github.com/xlni/mpaper.js/wiki/Code-Structure)
-### Env Variables
+### [Env Variables](https://github.com/xlni/mpaper.js/wiki/Env-Variables)
 ### Control Animation Workflow
 ### Object creation and removing
 ### Animation Effects
