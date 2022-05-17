@@ -95,9 +95,11 @@ Uncreate(options, offset, doneCallback)
 > > * Uncreate
 > > * DisappearToCenter
 > > * DisappearToPoint
+> > > * point
 > > * SpinInToNothing
 > > * FadeOutToLarge
 > > * FadeOutToPoint
+> > > * point
 > > * FadeOutToUp
 > > * FadeOutToDown
 > > * FadeOutToLeft
