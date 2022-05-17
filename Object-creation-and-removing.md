@@ -26,7 +26,7 @@ If paper.js' default behavior is preferred,  you need to put `paper.settings.ins
 Create(options, offset, doneCallback)
 * options: an plain js object, valid fields includes:
 > * target(s) :  an object or a list of objects.
-> * easing : (optional) animation easing type, default value is 'linear'. See [Anime API)(https://github.com/xlni/mpaper.js/wiki/Use-Anime.js-API) for more details.
+> * easing : (optional) animation easing type, default value is 'linear'. See [Anime API](https://github.com/xlni/mpaper.js/wiki/Use-Anime.js-API) for more details.
 > * duration :  (optional) animation duration in seconds, default value is 1
 > * type :  (optional)creation ui type. default value is 'FadeIn'
 > > > * ShowCreation                           
@@ -76,7 +76,7 @@ Create(options, offset, doneCallback)
 > > > > > * delay
 > > > > > * flipboard
 > > > > > * page_turn        
-* offset: (optional) specify animation time on timeline, default value is 'undefined'. See [Anime API)(https://github.com/xlni/mpaper.js/wiki/Use-Anime.js-API) for more details.
+* offset: (optional) specify animation time on timeline, default value is 'undefined'. See [Anime API](https://github.com/xlni/mpaper.js/wiki/Use-Anime.js-API) for more details.
 > * undefined : animation start when last animation is done.
 > * number :  absolute value (in seconds) for animation starting time in the timeline
 > * "+=|-=|*=|/=|"+ number :  relative value to the last animation end.
@@ -87,7 +87,7 @@ Create(options, offset, doneCallback)
 Uncreate(options, offset, doneCallback)
 * options: an plain js object, valid fields includes:
 > * target(s) :  an object or a list of objects.
-> * easing : (optional) animation easing type, default value is 'linear'. See [Anime API)(https://github.com/xlni/mpaper.js/wiki/Use-Anime.js-API) for more details.
+> * easing : (optional) animation easing type, default value is 'linear'. See [Anime API](https://github.com/xlni/mpaper.js/wiki/Use-Anime.js-API) for more details.
 > * duration :  (optional) animation duration in seconds, default value is 1
 > * type :  (optional)uncreate ui type. default value is 'FadeOut'
 > > * FadeOut
@@ -103,7 +103,7 @@ Uncreate(options, offset, doneCallback)
 > > * FadeOutToLeft
 > > * FadeOutToRight
 > > * ImageEffect  (see Create() above for image effect detail)
-* offset: (optional) specify animation time on timeline, default value is 'undefined'. See [Anime API)(https://github.com/xlni/mpaper.js/wiki/Use-Anime.js-API) for more details.
+* offset: (optional) specify animation time on timeline, default value is 'undefined'. See [Anime API](https://github.com/xlni/mpaper.js/wiki/Use-Anime.js-API) for more details.
 > * undefined : animation start when last animation is done.
 > * number :  absolute value (in seconds) for animation starting time in the timeline
 > * "+=|-=|*=|/=|"+ number :  relative value to the last animation end.
