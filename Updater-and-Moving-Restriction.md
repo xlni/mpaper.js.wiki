@@ -41,3 +41,46 @@ Every geometric figure has a method `addUpdater()`. we can register multiple upd
         path.addUpdater( aupdater , 5);
 
 ### Moving Restriction
+Moving restriction is an important feature for interactive animation. for example, when user drag a data point belonging to a function, it should move along a function curve.
+mpaper.js uses updater to implement moving restriction function. there are some builtin moving restrictions.
+
+    /* new MoveRestriction({
+     *      host : ...
+     *      pos_control : {   //define PositionControl type. if is undefined, use type='center'
+     *               shape: ..,
+     *               type: ...,
+     *       } 
+      *      type : ...   'mrs_x', 'mrs_y'.....
+     * })
+     */
+
+valid values for type: 
+> > * **'mrs_x'**:   move_restriction_on_x   (can only move on x direction)
+> > * **'mrs_y**':   move_restriction_on_y  (can only move on y direction)
+> > * **'mrs_range_x'**  move_restriction_on_x range (can only move on x range)
+> > > * type: mrs_range_x,
+> > > * min:  min x value
+> > > * max:  max x value
+> > *  **'mrs_range_y'**  move_restriction_on_y range (can only move on y range)
+> > > * type: mrs_range_y,
+> > > * min:  min y value
+> > > * max:  max y value 
+> >  * **'mrs_range'**  move_restriction_on_ rectangle range (can only move on area controlled by x -y range)
+> > > * type: mrs_range,
+> > > * min:  min x value
+> > > * max:  max x value
+> > > * min2:  min y value
+> > > * max2:  max y value 
+> >  * **'mrs_shape'**  move_restriction_on_ shape border or on path 
+     *      type: mrs_range,
+   *        shape: a path,
+   *        onborder: false|true ,  default is true
+   * 
+> >  * **'mrs_move_with'**  move_with a shape, keep distance and direction
+     *      type: mrs_move_with,
+   *        shape: a path 
+   * 
+> > * **'move_tracking'**  not a move restriction, but callback to update self moving location
+     *      type: mrs_move_with,
+   *        shape: a path ,
+   *        callback:  function(x_diff, y_idd);
