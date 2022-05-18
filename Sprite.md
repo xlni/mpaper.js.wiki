@@ -79,3 +79,39 @@ Method used to switch animation state of Sprite:
        Create({target: button});
  
 ## SVG Based Sprite
+Different from image-based Sprite, SpriteSVG use svg to define shape and animations.
+
+![spritesvg-2](https://user-images.githubusercontent.com/846322/168984401-95fe705e-e533-4508-b32f-dcd9b7606176.gif)
+
+    project.useBuiltinStyle('light'); 
+          sprite = new  SpriteSVG({  
+            position: view.center,
+            animation: 'standing',
+            state: '',
+            states: {
+                svg1 : {
+                data:   'M 251.0,177.0 C 251.0,177.0,251.0,177.0,251.0,177.0 L 509.0,164.0 C 509.0,164.0,509.0,164.0,509.0,164.0  C 514.0,375.0,514.0,375.0,514.0,375.0 L 296.0,360.0 C 296.0,360.0,296.0,360.0,296.0,360.0 ', 
+                },
+                svg2 : {
+                data: ' M251.0 177.0 C251.0 177.0 327.81528399999996 243.183726 391.0 240.0 L509.0 164.0 C509.0 164.0 609.72551 216.21652199999997 611.0 270.0 L514.0 375.0 C514.0 375.0 434.483296 438.02408 376.0 434.0 L296.0 360.0 C296.0 360.0 402.25489799999997 321.823066 402.0 292.0 C401.755098 263.346466 295.0 243.0 295.0 243.0', 
+                }
+            },
+            animations: {
+            standing: { 
+                fromdata:  'svg1' ,
+                todata:  'svg2' ,
+                morphtime:  3.0,
+                yoyo: true 
+            },
+            kicking:  { 
+                fromdata:  'svg1' ,
+                todata:  'svg2' ,
+                morphtime: 3.0,
+                yoyo:  false
+            }        
+            },
+            fillColor: 'red',
+            strokeColor: 'blue', 
+        });   
+       
+        Create({target: sprite})
