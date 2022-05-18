@@ -72,15 +72,15 @@ valid values for type:
 > > > * min2:  min y value
 > > > * max2:  max y value 
 > >  * **'mrs_shape'**  move_restriction_on_ shape border or on path 
-     *      type: mrs_range,
-   *        shape: a path,
-   *        onborder: false|true ,  default is true
-   * 
+> > > * type: mrs_range,
+> > > * shape: a path,
+> > > * onborder: false|true ,  default is true 
 > >  * **'mrs_move_with'**  move_with a shape, keep distance and direction
-     *      type: mrs_move_with,
-   *        shape: a path 
-   * 
+> > > * type: mrs_move_with,
+> > > * shape: a path  
 > > * **'move_tracking'**  not a move restriction, but callback to update self moving location
-     *      type: mrs_move_with,
-   *        shape: a path ,
-   *        callback:  function(x_diff, y_idd);
+> > > * type: mrs_move_with,
+> > > * shape: a path ,
+> > > * callback:  function(x_diff, y_idd);
+
+![move-restriction](https://user-images.githubusercontent.com/846322/169028918-8bbf9c7e-63ca-4419-a91b-f9490037f5f2.gif)
