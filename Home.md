@@ -9,10 +9,10 @@ What makes mpaper unique is its synchronized coding style for animation in Javas
 ### [Use Anime.js API](https://github.com/xlni/mpaper.js/wiki/Use-Anime.js-API)
 ### [Switch Between Different Scenes](https://github.com/xlni/mpaper.js/wiki/Switch-Between-Different-Scenes)
 ### [Working With Latex](https://github.com/xlni/mpaper.js/wiki/Working-With-Latex)
-### [Sprite](https://github.com/xlni/mpaper.js/wiki/Sprite)
+### Text 
 ### Common Geometric Shapes
 ### Coordinate Systems
-### Text
+### [Sprite](https://github.com/xlni/mpaper.js/wiki/Sprite) 
 ### [Updater and Moving Restriction](https://github.com/xlni/mpaper.js/wiki/Updater-and-Moving-Restriction)
 ### [Skin and Colors](https://github.com/xlni/mpaper.js/wiki/Skin-and-Colors)
 ### [Vector Operations from Paper.js](https://github.com/xlni/mpaper.js/wiki/Vector-Operations-from-Paper.js)
