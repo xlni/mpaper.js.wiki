@@ -13,7 +13,7 @@ What makes mpaper unique is its synchronized coding style for animation in Javas
 ### Common Geometric Shapes
 ### Coordinate Systems
 ### Text
-### [Updater and Moving Restriction]()
+### [Updater and Moving Restriction](https://github.com/xlni/mpaper.js/wiki/Updater-and-Moving-Restriction)
 ### [Skin and Colors](https://github.com/xlni/mpaper.js/wiki/Skin-and-Colors)
 ### [Vector Operations from Paper.js](https://github.com/xlni/mpaper.js/wiki/Vector-Operations-from-Paper.js)
 
