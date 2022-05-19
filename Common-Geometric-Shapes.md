@@ -1,3 +1,36 @@
+### Common Shapes
+> * Line  [Paper.js Docs](http://paperjs.org/reference/path/#path-line-from-to)
+> * PolyLine  [Paper.js Docs]()
+> * Circle [Paper.js Docs](http://paperjs.org/reference/path/#path-circle-center-radius)
+> * Annulus
+
+![annuns](https://user-images.githubusercontent.com/846322/169292700-cab44d38-ff3b-49aa-b156-e61829e8ec1d.png)
+
+    project.useBuiltinStyle('dark'); 
+        path3 =   new Path.Annulus({
+             center: [200, 200],
+             inner_radius: 30,
+             outer_radius : 50,
+             strokeColor: 'orange',
+             fillColor: 'red', 
+             strokeWidth: 0,
+        });  
+           path4 =   new Path.Annulus({
+            center: [400, 200],
+            inner_radius: 30,
+            outer_radius : 50,
+           strokeColor: 'orange',
+             fillColor: 'red',
+            inner_color: 'blue',
+            strokeWidth:0
+       }); 
+       Create({targets: [path3, path4 ], delay: 3});
+> * Rectangle [Paper.js Docs](http://paperjs.org/reference/path/#path-rectangle-rectangle)
+> * Ellipse [Paper.js Docs](http://paperjs.org/reference/path/#path-ellipse-object)
+> * Arc [Paper.js Docs](http://paperjs.org/reference/path/#path-arc-from-through-to)
+> * RegularPolygon [Paper.js Docs](http://paperjs.org/reference/path/#path-regularpolygon-object)
+> * Star [Paper.js Docs](http://paperjs.org/reference/path/#path-star-center-points-radius1-radius2)  
+
 ### LabeledDot
 ![AnnotedDot](https://user-images.githubusercontent.com/846322/169267895-52f3bd16-31c2-406a-bcb3-b64ef407acaf.png)
 
@@ -81,7 +114,7 @@ it is common for a line to have a tip ending.
       Create({targets: group})
 
 ***
-#### Make Line Draggable
+#### Make Line and PolyLine Draggable
 ![line-draggable](https://user-images.githubusercontent.com/846322/169286362-69c70483-666c-49ac-8798-8a59611d7614.gif)
 
     project.useBuiltinStyle('dark');   
@@ -101,3 +134,73 @@ it is common for a line to have a tip ending.
             poly.setVertexDraggable(true) 
             Create({targets: [line, poly]})
 
+### TwoStateButton
+![buttons](https://user-images.githubusercontent.com/846322/169290884-ceddc1cc-44df-4d3f-8ede-775c329a7149.gif)
+
+    project.useBuiltinStyle('dark');
+       //create image from html img tag with id = image-a
+       icon1 = new Raster('image-a'); 
+       icon2 = new Raster('image-b'); 
+         button = new  TwoStateButton({   
+           state1_icon :  icon1,
+            state2_icon:  icon2,
+            state1_name: 'state 1',
+           state2_name: 'state 2',
+           click_func: function(state){
+               console.log(state);
+           },  
+           toggle: true,
+           fillColor: 'red',
+           strokeColor: 'blue', 
+         });     
+           button2 = new  TwoStateButton({   
+             state1_name: 'state 1',
+            state2_name: 'state 2', 
+            click_func: function(state){
+                console.log(state);
+            },  
+            toggle: true,
+            fillColor: 'red',
+            strokeColor: 'blue', 
+          });    
+            button3 = new  TwoStateButton({   
+             state1_name: 'state 1',
+            state2_name: 'state 2',
+            width: 100,
+            height: 45,
+            click_func: function(state){
+                console.log(state);
+            },  
+            toggle: true,
+            fillColor: 'red',
+            strokeColor: 'blue', 
+          });    
+            button4 = new  TwoStateButton({   
+              state1_name: 'state 1',
+             state2_name: 'state 2', 
+             click_func: function(state){
+                 console.log(state);
+             },  
+             toggle: false,
+             fillColor: 'red',
+             strokeColor: 'blue', 
+           });    
+             button5 = new  TwoStateButton({   
+              state1_name: 'state 1',
+             state2_name: 'state 2', 
+             click_func: function(state){
+                 console.log(state);
+             },  
+             toggle: false, 
+             fillColor: 'red',
+             strokeColor: 'blue', 
+           });    
+           button5.disabled = true;
+           group = new Group(button, button2, button3, button4, button5);
+           group.align(false, 20)
+           group.position = view.center
+           Create({target: group})
+
+
+***
+###
