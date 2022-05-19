@@ -209,10 +209,92 @@
 ### Coordinate System
 ![coordsystem-2](https://user-images.githubusercontent.com/846322/169264088-78c436ff-ce39-4d9f-98c4-fc40cdc8910d.png)
 
+    project.useBuiltinStyle('light');  
+       center = view.center;  
+       l1 =  new  CoordinateSystem.ByRenderAreaAndAxies( {  
+                 render: [100, 100, 200, 200],
+                 x_range:[-20, 10, 4], 
+                 y_range:[-10,20,5], 
+                 include_tip:true,
+                 include_label:true,  
+                 exclude_origin_tick: true, 
+                strokeWidth: 3,
+                strokeColor: 'color3'
+        });    
+      l2 =  new  CoordinateSystem.ByRenderAreaAndAxies( {  
+               render: [350, 100, 200, 200],
+               x_range:[-20, 12, 4], 
+               y_range:[-10,20,5], 
+               include_tip:true,
+               include_label:true, 
+               show_grid: true,
+               grid_color: 'rgba(123,123,123,0.5)'  ,
+               exclude_origin_tick: true,
+          strokeWidth: 3,
+          strokeColor: 'color2'
+      }); 
+      Create({target: [ l1,l2]});
 
 ### Function Curves
 ![coordsystem-3](https://user-images.githubusercontent.com/846322/169264152-a50b5ce5-eea6-400d-863f-ca3cd9b06606.png)
 
+    project.useBuiltinStyle('dark');   
+        project.configuration.frame_width = 1000;
+        project.configuration.frame_height = 1000;
+       center = view.center;  
+       space =  new  CoordinateSystem.ByAxiesFullScreen( project, {   
+                 x_range:[-10, 10, 4], 
+                 y_range:[-10,20,5], 
+                 include_tip:true,
+                 include_label:true, 
+                 show_grid: true,
+                    strokeWidth: 3,
+                    strokeColor: 'strokeColor',
+                    dot_color: 'green',
+                    draggable_origin: true,
+                    draggable_x_dot: 1 ,
+                    draggable_y_dot: 2 ,
+        });
+        path = new R9Function.Linear({
+                  coord_system:  space,
+                  func  : function(x){  return  2*x  +2; },
+                  t_range:[-10,10,2],  
+                  strokeWidth: 3,
+                  strokeColor: 'color1'
+             });
+        path2 = new R9Function.ParameterFunc({
+                  coord_system:  space,
+                  func : function(t){  return [ Math.sin(2 * t), Math.sin(3 * t)]; },
+                  t_range:[0, Math.PI],  
+                  strokeWidth: 2,
+                  strokeColor: 'color2',
+                  scale_func: new LinearBase(3)
+             });
+        path3 = new R9Function.Circle({
+            coord_system:  space,
+            center: [1,1],
+            radius: 2,
+            strokeWidth: 2,
+            strokeColor: 'color3',
+            scale_func: new LinearBase(2)
+        });   
+        path4 = new R9Function.SVG({
+            coord_system:  space,
+            path_data :'M20,50c0,-16.56854 13.43146,-30 30,-30c16.56854,0 30,13.43146 30,30c0,16.56854 -13.43146,30 -30,30c-16.56854,0 -30,-13.43146 -30,-30z M50,60c5.52285,0 10,-4.47715 10,-10c0,-5.52285 -4.47715,-10 -10,-10c-5.52285,0 -10,4.47715 -10,10c0,5.52285 4.47715,10 10,10z',
+            t_range:[-10,10],  
+            strokeWidth: 2,
+            strokeColor: 'red',
+            scale_func: new LinearBase(0.1)
+        });    
+        path5  = new R9Function.SVG({
+            coord_system:  space,
+            path_data :'M20,50c0,-16.56854 13.43146,-30 30,-30c16.56854,0 30,13.43146 30,30c0,16.56854 -13.43146,30 -30,30c-16.56854,0 -30,-13.43146 -30,-30z M50,60c5.52285,0 10,-4.47715 10,-10c0,-5.52285 -4.47715,-10 -10,-10c-5.52285,0 -10,4.47715 -10,10c0,5.52285 4.47715,10 10,10z',
+            t_range:[-10,10],  
+            strokeWidth: 2,
+            strokeColor: 'blue',
+            keep_svg_unmapped: true 
+        });    
+        Create({target: [space, path, path2, path3, path4,path5]});
 
 ### Area Under Curve
  ![coordinate-system-4](https://user-images.githubusercontent.com/846322/169262920-c26af2e2-43d7-4db0-a94d-d3f94fece41e.gif)
