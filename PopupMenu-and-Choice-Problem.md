@@ -26,6 +26,8 @@
       Create({target: menu, duration:3})
 
 ### PopupMenu - Used as Choice Problem
+we can combine PopupMenu with different scenes. animation will jump to different story line based on user's choice....
+
 ![popupmenu-2](https://user-images.githubusercontent.com/846322/169352201-ec11d744-8ef8-4851-a5ef-976d887f60f8.gif)
 
     project.useBuiltinStyle('dark');  
