@@ -79,3 +79,25 @@ it is common for a line to have a tip ending.
       group.align(true, 25);
       group.position = view.center;
       Create({targets: group})
+
+***
+#### Make Line Draggable
+![line-draggable](https://user-images.githubusercontent.com/846322/169286362-69c70483-666c-49ac-8798-8a59611d7614.gif)
+
+    project.useBuiltinStyle('dark');   
+           center = view.center;  
+           line  = new Path.Line(center, center + [200,50]);  
+           line.strokeColor = 'orange'; 
+           line.strokeWidth = 3;
+           line.setTips('circle');
+           line.setVertexDraggable(true) 
+            poly =  new Path.PolyLine({
+                data:[20,50,30,10,40,100,30,90,80,50],
+                closed:false
+            }); 
+            poly.position =  center + [300,50]; 
+            poly.strokeColor = 'orange';
+            poly.strokeWidth = 3;
+            poly.setVertexDraggable(true) 
+            Create({targets: [line, poly]})
+
