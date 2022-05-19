@@ -207,8 +207,12 @@
 
 
 ### Coordinate System
+![coordsystem-2](https://user-images.githubusercontent.com/846322/169264088-78c436ff-ce39-4d9f-98c4-fc40cdc8910d.png)
+
 
 ### Function Curves
+![coordsystem-3](https://user-images.githubusercontent.com/846322/169264152-a50b5ce5-eea6-400d-863f-ca3cd9b06606.png)
+
 
 ### Area Under Curve
  ![coordinate-system-4](https://user-images.githubusercontent.com/846322/169262920-c26af2e2-43d7-4db0-a94d-d3f94fece41e.gif)
