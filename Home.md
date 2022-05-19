@@ -14,6 +14,7 @@ What makes mpaper unique is its synchronized coding style for animation in Javas
 ### [Common Geometric Shapes](https://github.com/xlni/mpaper.js/wiki/Common-Geometric-Shapes)
 ### [Coordinate Systems](https://github.com/xlni/mpaper.js/wiki/Coordinate-Systems)
 ### [Chart](https://github.com/xlni/mpaper.js/wiki/Chart)
+### [PopupMenu and Choice Problem](https://github.com/xlni/mpaper.js/wiki/PopupMenu-and-Choice-Problem)
 ### [Sprite](https://github.com/xlni/mpaper.js/wiki/Sprite) 
 ### [Updater and Moving Restriction](https://github.com/xlni/mpaper.js/wiki/Updater-and-Moving-Restriction)
 ### [Skin and Colors](https://github.com/xlni/mpaper.js/wiki/Skin-and-Colors)
