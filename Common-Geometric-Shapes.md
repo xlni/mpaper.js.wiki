@@ -203,4 +203,45 @@ it is common for a line to have a tip ending.
 
 
 ***
-###
+### Tooltips
+![tooltip](https://user-images.githubusercontent.com/846322/169345438-58f3ef98-9d51-4a80-87f4-3372721e6857.gif)
+
+    project.useBuiltinStyle('dark');  
+        center = view.center;  
+        path1 = new Path.Star({
+               center: center + [50, 100],
+               points: 12,
+               radius1: 10,
+               radius2: 20,
+               fillColor: 'color1', 
+               tooltip: 'this is a tooltip.....',
+               tooltip_type: 5
+           });  
+         path2 = new Path.Star({
+            center: center +  [100, 100],
+            points: 20,
+            radius1: 10,
+            radius2: 20,
+            fillColor: 'color1',
+            tooltip: 'this is a tooltip.....',
+            tooltip_type: 11
+        }); 
+         path3 = new Path.Star({
+            center: center +  [150, 100],
+            points: 30,
+            radius1: 10,
+            radius2: 20,
+            fillColor: 'white',
+            tooltip: 'this is a tooltip.....',
+            tooltip_type: 7
+        }); 
+         path4 = new Path.Star({
+            center: center +  [200, 100],
+            points: 25,
+            radius1: 10,
+            radius2: 20,
+            fillColor: 'white',
+            tooltip: 'this is a tooltip.....',
+            tooltip_type: 8
+        });  
+        Create({target: [path1, path2, path3, path4]})
