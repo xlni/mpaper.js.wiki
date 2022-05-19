@@ -209,3 +209,65 @@
 ### Coordinate System
 
 ### Function Curves
+
+### Area Under Curve
+ ![coordinate-system-4](https://user-images.githubusercontent.com/846322/169262920-c26af2e2-43d7-4db0-a94d-d3f94fece41e.gif)
+
+    project.useBuiltinStyle('dark');   
+        project.configuration.frame_width = 1000;
+        project.configuration.frame_height = 1000; 
+       Main();  
+            space =  new  CoordinateSystem.ByAxiesFullScreen( project, {   
+                   x_range:[-10, 10, 4], 
+                   y_range:[-10,20,5], 
+                   include_tip:true,
+                   include_label:true, 
+                   show_grid: true,
+                      strokeWidth: 3,
+                      strokeColor: 'color1', 
+                      dot_color: 'red',
+                      draggable_origin: true,
+                      draggable_x_dot: 1 ,
+                      draggable_y_dot: 2 ,
+          }); 
+          path = new R9Function.Linear({
+              coord_system:  space,
+              func  : function(x){  return  2*x  +2; },
+              t_range:[-10,10,2],  
+              strokeWidth: 3,
+              strokeColor: 'red',
+              fillColor: 'red'
+         }); 
+         Create({target: [space, path]}); 
+         Wait(2); 
+          areaUnderCurve = new  AreaUnderCurve({
+              space : space,
+              curve : path,
+              start_x : -3,
+              end_x : 5,
+              num_rects: 10,
+              fillColor: 'rgba(124,0,124,0.4)',
+          }); 
+          areaUnderCurve.setPostionControl();
+          Create({target: areaUnderCurve}); 
+         xx2_curve =   R9Function.ParameterFunc({
+              coord_system:  space,
+              func  : function(x){  return  0.2*x*x +2; },
+              t_range:[-10,10,2],  
+              is_param_func: false,
+              strokeWidth: 3,
+              strokeColor: 'color3', 
+              
+         }); 
+         Create({target: [xx2_curve]}); 
+         areaUnderCurve2 = new  AreaUnderCurve({
+              space : space,
+              curve : xx2_curve,
+              start_x : -4,
+              end_x : 4,
+              num_rects: 20,
+              fillColor: 'rgba(0,124,124,0.4)',
+          });
+          areaUnderCurve2.setPostionControl(); 
+          Create({target: [areaUnderCurve2]});
+
