@@ -48,7 +48,7 @@
         Create({target: group});
 
 ***
-Helper class RU comes with a handy method to generate sequence ID:
+#### Helper class RU comes with a handy method to generate sequence ID:
 > *   nextSequenceSymbol: function(symbol, upcase)
 > > * if input is integer, return integer + 1;
 > > * if input is letter, return next letter;
@@ -56,4 +56,26 @@ Helper class RU comes with a handy method to generate sequence ID:
 > > * if input is letter_integer, return letter_next integer
 > > * if input is letter^integer, return letter^next integer
 
+### Path With Tips Ending.
+it is common for a line to have a tip ending. 
+![line with tips](https://user-images.githubusercontent.com/846322/169273174-3a293c5b-60be-4661-9182-e733ffca06c9.png)
 
+    project.useBuiltinStyle('dark');  
+      center = view.center;
+      line1 = new Path.Line({ from: center,  to: center + [200,0]});   
+      line1.strokeColor = 'orange';
+      line1.fillColor = 'orange'; 
+      line2 =  line1.clone();
+      line2.setTips('circle'); 
+      line3 = line1.clone();
+      line3.setTips('star'); 
+      line4 =  line1.clone();
+      line4.setTips('polygon');
+      ine5 =  line1.clone()
+      line5.setTips('square'); 
+      line6 =  line1.clone();
+      line6.setTips('arrow');
+      group = new Group(line1, line2, line3, line4, line5, line6);
+      group.align(true, 25);
+      group.position = view.center;
+      Create({targets: group})
