@@ -20,7 +20,7 @@ Image imageObj is combination of a series of small images. when a state is defin
                  frameIndex: 0
                }); 
 
-![sprite-1](https://user-images.githubusercontent.com/846322/168962224-5fc86aa7-61e3-4658-a942-f0bfa585f47d.gif)
+![sprite-5](https://user-images.githubusercontent.com/846322/169424421-9907a230-288a-48c7-84c7-f01eb7b74d1a.gif)
 
 ***
 Method used to switch animation state of Sprite:
@@ -51,7 +51,7 @@ Method used to switch animation state of Sprite:
         Create({target: sprite});
 
         button = new  TwoStateButton({    
-             state1_name: '一直很安静', 
+             state1_name: 'sound of silence', 
              click_func: function(state){
                 sprite.setAnimation('idle')
              },   
@@ -61,7 +61,7 @@ Method used to switch animation state of Sprite:
        Create({target: button});
 
        button = new  TwoStateButton({    
-        state1_name: '偷着乐', 
+        state1_name: 'life is rosy', 
         click_func: function(state){
             sprite.setAnimation('happy')
         },   
@@ -70,7 +70,7 @@ Method used to switch animation state of Sprite:
        Create({target: button});
 
        button = new  TwoStateButton({    
-        state1_name: '一闪而过的坏心情', 
+        state1_name: 'once upon a time bad mood', 
         click_func: function(state){
             sprite.setAnimation('unhappy', true)
         },   
